@@ -4,12 +4,8 @@ This is a new project developing a image registration quality assurance module i
 ![GSI](https://indico.gsi.de/conferenceDisplay.py/getPic?picId=2&confId=4586)
 ![UK Erlangen](http://www.for2438.de/images/58b0573083555.gif)
 
-#### For developers
-To be added in the near future:
+#### Introduction
 
-1. source coding policy
-
-2. references on how to use Git
 
 #### Installation and Building
 See the [[installation help page|How-to-install-the-SlicerDIRQA-module]]!
