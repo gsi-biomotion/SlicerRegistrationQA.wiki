@@ -5,7 +5,7 @@ This is a new project developing a image registration quality assurance module i
 ![UK Erlangen](http://www.for2438.de/images/58b0573083555.gif)
 
 #### Introduction
-See the [[Introduction|Introduction & Tutorial]]!
+See the [[Introduction|Introduction-&-Tutorial]]!
 
 #### Installation and Building
 See the [[installation help page|How-to-install-the-SlicerDIRQA-module]]!
