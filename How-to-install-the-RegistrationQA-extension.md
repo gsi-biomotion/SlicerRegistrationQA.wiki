@@ -6,7 +6,7 @@ Currently the extension is not (yet) available via the slicer extension manager,
 You will have to follow the Slicer4 installation guide for installation from source discribed on the Slicer [wiki page](http://www.slicer.org/slicerWiki/index.php/Documentation/4.0/Developers/Build_Instructions). Make sure your system meets all the requirements, including the compatible versions of the standard C++ libraries, QT, and cmake.
 
 ### II.2 Download the SlicerRT source code from GitHub
-The RegistrationQA extension requires locally installed and build version of SlicerRT. Clone the SlicerRT git repository with the following command:
+The RegistrationQA extension requires locally installed and build version of [SlicerRT](http://slicerrt.github.io/). Clone the SlicerRT git repository with the following command:
 
     $ git clone https://github.com/SlicerRt/SlicerRT.git SlicerRT-Source
 
@@ -36,6 +36,6 @@ Create a directory SlicerRegistrationQA-build and change to this directory. You 
 
 for more details see the Slicer [wiki page](http://www.slicer.org/slicerWiki/index.php/Documentation/Nightly/Developers/Build_Module)
 
-#### III.4. Add the Extension's library paths to Slicer
+### III.6. Add the Extension's library paths to Slicer
 As for any other manually installed Slicer extension you have to add the lib/module_type directories of the module to the search path of Slicer. You do so by editing the applicatin settings after Slicer startup selecting _Edit -> Application Settings -> Modules_, adding the _lib/module_type_ paths from your SlicerRegistrationQA-build directory and restarting Slicer. Voila, you are ready to go.
 
